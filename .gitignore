@@ -1,0 +1,10 @@
+# private notes
+plan.md
+
+# Python environment
+.venv/
+__pycache__/
+
+# generated files (rebuilt by train.py)
+data/
+*.pt
